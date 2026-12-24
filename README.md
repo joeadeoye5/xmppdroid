@@ -160,5 +160,3 @@ If you are considering a substantial change, open an issue first so the approach
 XmppDroid is licensed under the **GNU General Public License v3.0 only (GPL-3.0-only)**. You may copy, modify and redistribute the project under the terms of this licence; distributed modified versions and derivative works must comply with its copyleft requirements. See [LICENSE](LICENSE) for the complete licence text.
 
 Third-party dependencies and assets may be distributed under their own licences. Their terms continue to apply.
-
-<!-- Test contribution: XmppDroid PR workflow -->
